@@ -2,4 +2,4 @@
 
 In progress..
 
-![architecture diagram](/images/credidt-card-system.png)
+![architecture diagram](/images/credit-card-system.png)
